@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.seekerpulse",
+      "sha256_cert_fingerprints": [
+        "02:C8:BC:C0:10:12:B4:F7:CA:8F:3E:B6:98:05:7B:14:20:8C:E4:00:92:8D:5A:BC:15:BF:0E:B3:5E:6E:C3:BD"
+      ]
+    }
+  }
+]

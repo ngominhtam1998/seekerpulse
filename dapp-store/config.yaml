@@ -1,0 +1,50 @@
+# Solana Mobile dApp Store Publishing Manifest Template for SeekerPulse
+# Reference: https://docs.solanamobile.com/dapp-publishing/overview
+publisher:
+  name: SeekerPulse Labs
+  website: https://ngominhtam1998.github.io/seekerpulse
+  email: ngominhtam1998@gmail.com
+  media:
+    - purpose: icon
+      uri: ../og-image.png
+
+app:
+  name: SeekerPulse
+  address: "" # Populated upon `dapp-store create app` on Solana Mainnet
+  android_package: com.seekerpulse
+  urls:
+    license_url: https://github.com/ngominhtam1998/seekerpulse/blob/main/LICENSE
+    copyright_url: https://ngominhtam1998.github.io/seekerpulse
+    privacy_policy_url: https://ngominhtam1998.github.io/seekerpulse#privacy
+    website: https://ngominhtam1998.github.io/seekerpulse
+  media:
+    - purpose: icon
+      uri: ../og-image.png
+
+release:
+  address: "" # Populated upon `dapp-store create release`
+  media:
+    - purpose: icon
+      uri: ../og-image.png
+  files:
+    - purpose: install
+      uri: ../app/build/outputs/apk/release/app-release.apk
+  catalog:
+    en-US:
+      name: SeekerPulse
+      short_description: "Phone-first Solana long-tail radar, QR risk scanner, alerts & NFC Tap & Pay powered by CoinGecko."
+      long_description: >-
+        SeekerPulse is a native Android & Solana Seeker companion built with Jetpack Compose,
+        Seeker Connect (Mobile Wallet Adapter), and live CoinGecko / GeckoTerminal on-chain data.
+        Pin live long-tail pools and wallet balances to your Android home screen, scan token or
+        Solana Pay QR codes via CameraX for instant liquidity + Mint/Freeze authority rug-risk briefs,
+        monitor background token thresholds with Android WorkManager push alerts, and settle multi-fiat
+        checkouts over NFC NDEF and Devnet MWA signing. Data powered by CoinGecko API.
+      new_in_version: "Initial v1.0.0 release with Pulse Radar, Home-Screen Widget, CameraX Risk Scanner, WorkManager Alerts, and NFC Tap & Pay."
+      saga_features: >-
+        Optimized for Solana Seeker: native Seeker Connect hardware wallet integration,
+        Seeker Genesis Token (SGT) & SKR detection, CameraX QR auditing, NFC NDEF checkout,
+        and Home-Screen Radar Widget.
+  android_details:
+    locales:
+      - en-US

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">SeekerPulse</string>
+    <string name="widget_name">SeekerPulse Radar</string>
+    <string name="widget_description">Live Solana long-tail token pulse, rug-risk badges, and connected wallet SOL balance powered by CoinGecko API.</string>
+    <string name="notification_channel_name">Token Price &amp; Liquidity Alerts</string>
+    <string name="notification_channel_desc">Background CoinGecko price and pool liquidity alerts monitored by SeekerPulse.</string>
+</resources>

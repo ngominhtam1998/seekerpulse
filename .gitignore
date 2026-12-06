@@ -1,0 +1,29 @@
+# Android & Gradle build outputs
+*.iml
+.gradle/
+.kotlin/
+build/
+app/build/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# Local config, secrets, & signing keystores
+local.properties
+.env
+*.jks
+*.keystore
+*.p12
+
+# IDE & OS
+.idea/
+.DS_Store
+Thumbs.db
+node_modules/
+.agents/
+
+# Large binaries & QA artifacts (published via GitHub Releases instead of Git history)
+*.mp4
+*.apk
+media/frame0.jpg
+media/contact_sheet.jpg

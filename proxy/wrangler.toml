@@ -1,0 +1,8 @@
+name = "seekerpulse-coingecko-proxy"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Set secrets via Wrangler CLI (never commit real keys):
+#   wrangler secret put COINGECKO_PRO_API_KEY
+#   # or for free Demo tier:
+#   wrangler secret put COINGECKO_DEMO_API_KEY

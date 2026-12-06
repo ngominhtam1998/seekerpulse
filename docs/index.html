@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SeekerPulse — Phone-First Solana Long-Tail Radar &amp; Risk Scanner</title>
+  <link rel="icon" href="favicon.ico" />
+  <style>
+    :root {
+      --bg: #080b12;
+      --surface: #101624;
+      --card: #151e30;
+      --border: #25344e;
+      --emerald: #14f195;
+      --violet: #9945ff;
+      --text: #f3f6fc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      padding: 40px 20px;
+    }
+    .wrap { max-width: 820px; margin: 0 auto; }
+    .pill {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(20, 241, 149, 0.12);
+      border: 1px solid rgba(20, 241, 149, 0.45);
+      color: var(--emerald);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.5px;
+      margin-bottom: 14px;
+    }
+    h1 { font-size: 40px; letter-spacing: -0.8px; margin-bottom: 12px; }
+    .lead { color: var(--muted); font-size: 18px; margin-bottom: 28px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px;
+    }
+    .card h3 { color: var(--emerald); margin-bottom: 6px; font-size: 16px; }
+    .card p { color: var(--muted); font-size: 14px; }
+    .cta {
+      display: inline-block;
+      background: var(--emerald);
+      color: #05130d;
+      text-decoration: none;
+      font-weight: 800;
+      padding: 12px 20px;
+      border-radius: 12px;
+      margin-right: 12px;
+    }
+    .cta.secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--violet);
+    }
+    footer {
+      margin-top: 40px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <span class="pill">SOLANA SEEKER · NATIVE ANDROID · COINGECKO API</span>
+    <h1>SeekerPulse</h1>
+    <p class="lead">
+      A genuine phone-only native Android companion for Solana Seeker: Home-Screen Radar Widget,
+      CameraX Pre-Buy QR Risk Scanner, WorkManager Background Price Alerts, and NFC Tap &amp; Pay POS
+      powered by CoinGecko on-chain data and Seeker Connect (Mobile Wallet Adapter).
+    </p>
+    <p style="margin-bottom: 32px;">
+      <a class="cta" href="https://github.com/ngominhtam1998/seekerpulse/releases/download/v1.0.0/SeekerPulse-v1.0.0.apk">Download v1.0.0 APK (3.39 MB)</a>
+      <a class="cta secondary" href="https://github.com/ngominhtam1998/seekerpulse">Source Code</a>
+    </p>
+    <div class="grid">
+      <div class="card">
+        <h3>1. Pulse + Home Widget</h3>
+        <p>Live Solana trending DEX pools with deterministic 0–100 Rug-Risk scores and 1-tap Android launcher widget pinning.</p>
+      </div>
+      <div class="card">
+        <h3>2. CameraX QR Risk Scanner</h3>
+        <p>Scan token mints or Solana Pay QRs for instant CoinGecko liquidity depth + live Solana RPC Mint/Freeze authority audits.</p>
+      </div>
+      <div class="card">
+        <h3>3. WorkManager Push Alerts</h3>
+        <p>Persistent background price &amp; liquidity monitors firing native Android notifications with deep-link inspection.</p>
+      </div>
+      <div class="card">
+        <h3>4. NFC Tap &amp; Pay + MWA</h3>
+        <p>Multi-fiat (USD/VND/EUR/JPY) Solana Pay QR &amp; NFC NDEF tag writer with real Seeker Connect Devnet signing.</p>
+      </div>
+    </div>
+    <section id="privacy" class="card">
+      <h3>Privacy &amp; Key Safety</h3>
+      <p>
+        SeekerPulse embeds zero API keys in its APK, collects zero analytics or tracking telemetry,
+        and never accesses private keys — all cryptographic signatures are delegated exclusively to
+        your Solana Mobile Wallet Adapter / Seeker Seed Vault wallet.
+      </p>
+    </section>
+    <footer>
+      <strong>Data powered by CoinGecko API.</strong> Built for the Long Tail: Seeker Mobile Apps with CoinGecko Data track.
+    </footer>
+  </div>
+</body>
+</html>
